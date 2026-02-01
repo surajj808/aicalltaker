@@ -1,0 +1,37 @@
+[project]
+name = "livekit-voice-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.12.0",
+    "bitsandbytes>=0.49.0",
+    "dateparser>=1.2.2",
+    "deep-translator>=1.11.4",
+    "googletrans>=4.0.2",
+    "huggingface-hub[hf-xet]>=0.36.0",
+    "langchain-ollama>=1.0.1",
+    "langcodes[data]>=3.5.1",
+    "langdetect>=1.0.9",
+    "langid>=1.1.6",
+    "livekit>=1.0.23",
+    "livekit-agents[azure,groq,openai,sarvam,silero,turn-detector]~=1.3",
+    "livekit-api>=1.1.0",
+    "livekit-blingfire>=1.1.0",
+    "livekit-plugins-azure>=1.3.10",
+    "livekit-plugins-groq>=1.3.10",
+    "livekit-plugins-noise-cancellation~=0.2",
+    "livekit-plugins-openai>=1.3.10",
+    "livekit-plugins-sarvam>=1.3.10",
+    "livekit-plugins-silero>=1.3.10",
+    "livekit-plugins-turn-detector>=1.3.10",
+    "livekit-protocol>=1.1.1",
+    "loguru>=0.7.3",
+    "numpy>=2.4.0",
+    "pycountry>=24.6.1",
+    "pytest>=9.0.2",
+    "pytest-asyncio>=1.3.0",
+    "python-dotenv>=1.2.1",
+    "redis>=7.1.0",
+    "sentence-transformers>=5.2.0",
+    "torch>=2.9.1",
+]
